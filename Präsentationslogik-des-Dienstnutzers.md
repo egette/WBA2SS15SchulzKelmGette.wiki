@@ -23,3 +23,5 @@ Ein kurzer Javascript-Code in diesen HTML Seiten überprüft ob der User eingelo
 
 
 ![......](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/statistik.JPG)
+#Präsentationslogik der Statistiken
+Die Statistiken werden nach User in die ejs Datei injeziert und mit jQuery verarbeitet. Hierzu werden aus den richtig und falsch beantworteten Fragen ein Prozentwert errechnet welcher dann prozentual auf die maximale Höhe der Balken aufgeteilt wird um eine optisch ansprechende Darstellung zu gewährleisten.
