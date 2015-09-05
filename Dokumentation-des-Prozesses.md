@@ -20,6 +20,6 @@ Der letzte Schritt war eine Implementation von Nutzern, welche sich mittels eine
 
 #Fazit
 
-Im großen und ganzen haben wir nahezu alle Ziele, die wir uns gesetzt haben, auch erreichen können. Die Funktionen wie ein Feedback beim Login oder ein Admin bereich hätten wir bei etwas mehr zeit durchaus realisieren können. 
+Im großen und ganzen haben wir nahezu alle Ziele, die wir uns gesetzt haben, auch erreichen können. Die Funktionen wie ein Feedback beim Login oder ein Admin Bereich hätten wir bei etwas mehr Zeit durchaus realisieren können. 
 Durch dieses Projekt haben wir viel über Middlewares, Datenbanken und den generellen Aufbau von Serverstrukturen gelernt. Das Praktische Anwenden des gelernten Wissens aus der Vorlesung und dem Workshop war eine gute Basis für das Projekt und hat uns sehr geholfen.
 Für zukünftige Projekte haben wir einige Dinge mitgenommen, wie beispielsweise, dass eine gute Planung, gerade die der Ressouren und der Datenbankstruktur von Anfang an von fundamentaler Wichtigkeit sind, um einen strukturierten und stabilen Service zu gewährleisten.
