@@ -24,9 +24,11 @@ Durch den zweiten externen Request auf den Dienstgeber werden die Daten einer zu
 
 Will ein User sich ausloggen, wird beim Localstorage der token und der name des Users entfernt, und man gelangt wieder auf die Startseite.
 
-![logout](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/logout.JPG)
+![logout](https://github.com/egette/WBA2SS15SchulzKelmGette/b
+lob/master/Doku/Codeschnippsel/logout.JPG)
 
 
 #Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
 
 Aktuell bekommt der User fehlerhaftes Feedback beim Login, da die Überprüfung beim Dienstnutzer noch implementiert wurde. 
+Außerdem wurde aus Zeitmangel noch kein Admin Bereich realisiert, über den man User oder Fragen löschen oder ändern könnte. 
