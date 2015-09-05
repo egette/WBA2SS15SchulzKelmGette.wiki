@@ -3,3 +3,12 @@ Die Präsentationslogik des Dienstnutzers unseres Projekts Studiquiz basiert auf
 Wenn der Bereich Quiz gewählt wurde, muss der User erst ein Fach auswählen. Nachdem er eine Frage beantwortet hat wird mittels AJAX die Antwort an die Statistik gesendet. Geht er nun in den Statistikbereich wird ihm die Anzahl der richtig und falsch beantworteten Fragen fächerübergreifend in einem Säulendiagramm angezeigt. Dazu kann er zwischen den Buttons Gesamt und den anderen Fächern entscheiden und somit filtern welche Statistik er sehen möchte.
 
 ![layout](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/layout.jpg)
+
+
+![eingeloggt](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/eingeloggt.JPG)
+
+![...](https://github.com/egette/WBA2SS15SchulzKelmGette/commit/6b30b2a202b84dc99181f2e426425180dcfe883d)
+
+![..](https://github.com/egette/WBA2SS15SchulzKelmGette/commit/6b30b2a202b84dc99181f2e426425180dcfe883d)
+
+![statistik](https://github.com/egette/WBA2SS15SchulzKelmGette/commit/6b30b2a202b84dc99181f2e426425180dcfe883d)
