@@ -16,3 +16,10 @@ Die Daten die an den Dienstgeber gesendet wurden waren nicht im richtigen Format
 Der nächste Schritt war die Implementation der Nutzeroberfläche wobei hier Bootstrap zur Hilfe gezogen wurde um eine schnellere Implementation zu ermöglichen.
 Das Erstellen der Statistiken war der nächste Schritt welcher wieder einige Probleme aufwarf, da der asynchrone Ajax POST, welcher bei der Beantwortung einer Frage abgeschickt wurde nicht komplettiert werden konnte, da das Quiz als Form geschrieben war, welche beim abschicken die Seite neu lud. Nach dem erkennen dieses Problems war das beheben jedoch einfach und die Statistiken mussten nur noch nach Fächern aufgeteilt werden.
 Der letzte Schritt war eine Implementation von Nutzern, welche sich mittels eines Tokens authentifizieren. Leider konnte diese Funktion aus Zeitmangel nicht komplett fertig gestellt werden und der Nutzer erhält kein Feedback bei einem fehlerhaften Nutzernamen oder Passwort.
+
+
+#Fazit
+
+Im großen und ganzen haben wir nahezu alle Ziele, die wir uns gesetzt haben, auch erreichen können. Die Funktionen wie ein Feedback beim Login oder ein Admin bereich hätten wir bei etwas mehr zeit durchaus realisieren können. 
+Durch dieses Projekt haben wir viel über Middlewares, Datenbanken und den generellen Aufbau von Serverstrukturen gelernt. Das Praktische Anwenden des gelernten Wissens aus der Vorlesung und dem Workshop war eine gute Basis für das Projekt und hat uns sehr geholfen.
+Für zukünftige Projekte haben wir einige Dinge mitgenommen, wie beispielsweise, dass eine gute Planung, gerade die der Ressouren und der Datenbankstruktur von Anfang an von fundamentaler Wichtigkeit sind, um einen strukturierten und stabilen Service zu gewährleisten.
