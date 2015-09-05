@@ -7,8 +7,10 @@ Wenn der Bereich Quiz gewählt wurde, muss der User erst ein Fach auswählen. Na
 
 ![eingeloggt](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/eingeloggt.JPG)
 
-![...](https://github.com/egette/WBA2SS15SchulzKelmGette/commit/6b30b2a202b84dc99181f2e426425180dcfe883d)
+![...](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz1.JPG)
 
-![..](https://github.com/egette/WBA2SS15SchulzKelmGette/commit/6b30b2a202b84dc99181f2e426425180dcfe883d)
+![..](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz1.JPG)
 
-![statistik](https://github.com/egette/WBA2SS15SchulzKelmGette/commit/6b30b2a202b84dc99181f2e426425180dcfe883d)
+![....](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz2.jpg)
+
+![......](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/statistik.JPG)
