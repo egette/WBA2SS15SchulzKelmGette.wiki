@@ -15,6 +15,8 @@ Wenn der Bereich Quiz gewählt wurde, muss der User erst ein Fach auswählen. Na
 Mittels ejs werden die Json-Daten der Fragen in die HTML Seite geladen und innerhalb eines <fieldsets> geschrieben. Jede Antwortmöglichkeit hat ein eigenen Radio-Button und einen value der von 0 bis 3 geht. 
 Dieser value wird mit der Variable der richtigen Antwort verglichen und danach mit AJAX auf die Ressource "/statistic" weitergeleitet.
 
+Als Alternative zu unserer Präsentationslogik könnten auch die Daten mittels AJAX injiziert werden, sodass die Seite bei der Beantwortung einer Frage nicht neugeladen werden müsste. Dies konnten wird aufgrund des Zeitmangels nicht realisieren. 
+
 #Präsentationslogik der User
 Über das Node Plugin "node-localstorage" wird beim erfolgreichen einloggen der Username und ein Token lokal beim User zwischengespeichert. Beim Dienstnutzer werden diese Variablen eingelesen und in die HTML Dateien geschrieben. 
 Ein kurzer Javascript-Code in diesen HTML Seiten überprüft ob der User eingeloggt ist oder nicht und ändert gegebenenfalls Klassen in der HTML so, dass nur die Bereiche sichtbar sind, die von eingeloggten User sichtbar sein sollen.
