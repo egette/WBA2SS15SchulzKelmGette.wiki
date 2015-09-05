@@ -2,6 +2,7 @@
 
 Zum einen haben wir eine Anwendungslogik auf dem Dienstnutzer (dienstnutzer.js). Sie besteht darin, dass der Nutzer des Dienstes zu einem Fach ein Quiz starten kann. Dieses Quiz beinhaltet Fragen des Faches die in einer zufälligen Reihenfolge ausgegeben werden, ohne dass sich die gleiche Frage wiederholt bis alle Fragen des Faches vom Nutzer beantwortet wurden. Die Antworten zu den jeweiligen Fragen werden ebenfalls in einer zufälligen Reihenfolge präsentiert.
 Dies funktioniert, da jede Frage eine ID zugewiesen bekommt, weil jedes Fach ein Array mit den dazugehörigen IDs der Fragen hat. 
+
 ![code teil 1](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/1-schnipp.JPG)
 
 
