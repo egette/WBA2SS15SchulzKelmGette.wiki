@@ -9,7 +9,6 @@ Wenn der Bereich Quiz gewählt wurde, muss der User erst ein Fach auswählen. Na
 
 ![...](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz1.JPG)
 
-![..](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz1.JPG)
 
 ![....](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz2.jpg)
 
