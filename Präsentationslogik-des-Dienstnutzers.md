@@ -5,11 +5,19 @@ Wenn der Bereich Quiz gewählt wurde, muss der User erst ein Fach auswählen. Na
 ![layout](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/layout.jpg)
 
 
-![eingeloggt](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/eingeloggt.JPG)
-
 ![...](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz1.JPG)
 
 
 ![....](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/quiz2.jpg)
+
+#Präsentationslogik des Quiz
+
+Mittels ejs werden die Json-Daten der Fragen in die HTML Seite geladen und innerhalb eines <fieldsets> geschrieben. Jede Antwortmöglichkeit hat ein eigenen Radio-Button und einen value der von 0 bis 3 geht. 
+Dieser value wird mit der Variable der richtigen Antwort verglichen und danach mit AJAX auf die Ressource "/statistic" weitergeleitet.
+
+#Präsentationslogik der User
+Über das Node Plugin "node-localstorage" wird beim erfolgreichen einloggen der Username und ein Token lokal beim User zwischengespeichert. Beim Dienstnutzer werden diese Variablen eingelesen und in die HTML Dateien geschrieben. 
+Ein kurzer Javascript-Code in diesen HTML Seiten überprüft ob der User eingeloggt ist oder nicht und ändert gegebenenfalls Klassen in der HTML so, dass nur die Bereiche sichtbar sind, die von eingeloggten User sichtbar sein sollen.
+
 
 ![......](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/statistik.JPG)
