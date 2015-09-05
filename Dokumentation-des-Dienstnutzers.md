@@ -18,3 +18,10 @@ In der Variable path_question_id wird nun der Pfad zur Fragen ID für den zweite
 ![code teil 3](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/Schnipp3.PNG)
 
 Durch den zweiten externen Request auf den Dienstgeber werden die Daten einer zufälligen Frage angefragt. In dem Array von der Variable adata2 werden diese Daten gespeichert. Es wird nun ein leeres Array namens random_ans erstellt, dazu wird in der Variable richtige_ans die richtige Antwort auf die Frage zwischengespeichert. Nun werden alle Antworten der Frage auf das Array hinzugefügt. Die Funktion „shuffle(o)“ mischt die Positionen im Array, und wird mit „shuffle(random_ans)“ auf das Array der Antwortmöglichkeiten angewendet. Die nachfolgende for-Schleife zählt durch das ganze Array und die dazugehörige if-Bedingung vergleicht die Position der richtigen Antwort. Die Position der richtigen Anwort im Array wird auf adata2[0].answer abgelegt, sowie auf adata2[0].random_ans das Array abgespeichert wird.
+
+
+#Anwendungslogik Logout
+
+Will ein User sich ausloggen, wird beim Localstorage der token und der name des Users entfernt, und man gelangt wieder auf die Startseite.
+
+![logout](https://github.com/egette/WBA2SS15SchulzKelmGette/blob/master/Doku/Codeschnippsel/logout.JPG)
